@@ -1,0 +1,4 @@
+transformers
+pypdf
+textwrap3
+torch
